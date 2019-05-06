@@ -4,6 +4,6 @@ Here, we'll include details that we won't put in the main repo.
 
 Contents:
 
-* [Roadmap](Roadmap.md)
+* [Roadmap](https://github.com/Clocks-in-a-Cooler/procyon_skies/wiki/Roadmap)
 
-* [Technical Details](Technicals.md)
+* [Technical Details](https://github.com/Clocks-in-a-Cooler/procyon_skies/wiki/Technicals)
