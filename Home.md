@@ -7,3 +7,5 @@ Contents:
 * [Roadmap](https://github.com/Clocks-in-a-Cooler/procyon_skies/wiki/Roadmap)
 
 * [Technical Details](https://github.com/Clocks-in-a-Cooler/procyon_skies/wiki/Technicals)
+
+* [Documentation](https://github.com/Clocks-in-a-Cooler/procyon_skies/wiki/Documentation)
