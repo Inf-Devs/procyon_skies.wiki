@@ -8,9 +8,11 @@
 
 - [ ] resources
 
-- [ ] asteroids for players to blast
+- [x] asteroids for players to blast
 
 - [ ] planets, as shops and gathering places
+
+- [ ] upgrades to weapons and ships
 
 - [ ] dying mechanism
 
