@@ -50,7 +50,7 @@ Represents the sun. Big, yellow, doesn't move.
 
 ### `Planet`
 
-Orbits the star. There are two of them, one on either side of the asteroid belt. They are blue.
+Orbits the star. There are two of them, one on either side of the asteroid belt. They also turn slowly.
 
 ## Updating everything
 
@@ -67,3 +67,15 @@ Every object has an `update()` method which is then called. Usually, `update()` 
 ### Kepler's Law (kind of)
 
 ### Collision detection
+
+To simplify collision detection, every object is the game is treated as a circle.
+
+### Asteroid Spawning
+
+Asteroids are spawned via the `spawn_asteroid()` function. As mentioned before, asteroids spawn in a belt around the star.
+
+First, a location within the asteroid belt is picked. This is done by first choosing the distance from the star (800 to 900 pixels), then its angle relative to the star (from 0 to 2&#960; radians). The `x` coordinate is given with `x = Math.cos(angle) * distance` and the y coordinate is given with `y = Math.sin(angle) * distance`.
+
+> Note: in the source code of `spawn_asteroid()`, `distance` is replaced with `spawn_radius`.
+
+If there are more than 100 asteroids present or if a player is within 1000 pixels of the spawning point, then the asteroid is not spawned.
