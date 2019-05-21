@@ -6,6 +6,10 @@
 
 - [ ] more weapons
 
+- [ ] hotswapping weapons
+
+- [ ] some use for resources
+
 - [ ] planets, as shops and gathering places
 
 - [ ] upgrades to weapons and ships
@@ -18,4 +22,4 @@
 
 ### Client side to-do:
 
-- [ ] a player guide
+- [ ] tooltips and help in playing the game
