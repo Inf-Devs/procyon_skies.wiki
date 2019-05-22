@@ -4,17 +4,17 @@
 
 - [ ] scoring mechanism
 
-- [ ] more weapons
+- [ ] more weapons - check notes
 
-- [ ] hotswapping weapons
+- [ ] hotswapping weapons - at stations only?
 
-- [ ] some use for resources
+- [ ] some use for resources 
 
 - [ ] planets, as shops and gathering places
 
 - [ ] upgrades to weapons and ships
 
-- [x] dying mechanism
+- [x] dying mechanism - death screen
 
 ### Server side to-do:
 
@@ -22,4 +22,4 @@
 
 ### Client side to-do:
 
-- [ ] tooltips and help in playing the game
+- [ ] tooltips and help in playing the game - at relevant features as a small popup
