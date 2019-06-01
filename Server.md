@@ -58,6 +58,10 @@ The server first calculates the amount of time since the last update (in millise
 
 Every object has an `update()` method which is then called. Usually, `update()` is just calculating a new position and checking for collision.
 
+## Resources
+
+A `resource` is defined in `resources.js` and contains its display name and base value. For practical usage, each instance of a resource is gotten using `get_resources()` in `resources.js` and to access the number, use `resource[key].count`.
+
 ## Miscellaneous
 
 ### Physics
