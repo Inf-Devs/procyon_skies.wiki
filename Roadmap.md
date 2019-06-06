@@ -10,15 +10,13 @@
 
 - [ ] some use for resources 
 
-- [ ] planets, as shops and gathering places
+- [ ] planets, (they will have a use)
 
 - [ ] upgrades to weapons and ships
 
-- [x] dying mechanism - death screen
-
 ### Server side to-do:
 
-- [ ] sort the source code of `main.js`, since it's a bit messy right now
+- [ ] find bugs
 
 ### Client side to-do:
 
